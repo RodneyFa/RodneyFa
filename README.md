@@ -19,5 +19,5 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rodneyfa&show_icons=true&locale=en" alt="rodneyfa" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rodneyfa&" alt="rodneyfa" /></p>
+<p><img align="center" src="https://streak-stats.demolab.com/?user=rodneyfa" alt="rodneyfa" /></p>
 
