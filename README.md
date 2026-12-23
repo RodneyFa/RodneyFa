@@ -66,8 +66,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rodneyfa&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=rodneyfa&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rodneyfa&show_icons=true&hide_border=true&theme=tokyonight&v=2" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=rodneyfa&layout=compact&hide_border=true&theme=tokyonight&v=2" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com/?user=rodneyfa&hide_border=true&theme=tokyonight" alt="GitHub streak" />
 
